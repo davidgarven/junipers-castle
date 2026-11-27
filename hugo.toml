@@ -1,0 +1,4 @@
+baseURL = 'https://davidgarven.github.io/junipers-castle/'
+locale = 'en-us'
+title = 'My New Hugo Project'
+theme = 'PaperMod'
