@@ -1,5 +1,5 @@
 /* Light Mode Colors */
-:root {
+html:root {
     --theme: #f8f9fa;       /* Main page background */
     --entry: #ffffff;       /* Post card background */
     --primary: #1a1a1a;     /* Headings & main text */
@@ -10,8 +10,8 @@
 }
 
 /* Dark Mode Colors */
-.dark {
-    --theme: #121417;       /* Main page background */
+html:root[data-theme="dark"] {
+    --theme: #2f2625;       /* Main page background */
     --entry: #1b1f24;       /* Post card background */
     --primary: #e6edf3;     /* Headings & main text */
     --secondary: #8b949e;   /* Subtitles, dates, & summaries */
