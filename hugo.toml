@@ -1,4 +1,30 @@
 baseURL = 'https://davidgarven.github.io/junipers-castle/'
-locale = 'en-us'
-title = 'My New Hugo Project'
-theme = 'PaperMod'
+languageCode = 'en-us'
+title = "Juniper's Castle"
+theme = "PaperMod"
+[params]
+  # Specify which folders appear in the main homepage post feed
+  mainSections = ["food", "movies"]
+  defaultTheme = "dark"
+
+[params.homeInfoParams]
+  Title = "Hi"
+  Content = "Welcome to my corner of the internet."
+
+[[menu.main]]
+  identifier = "food"
+  name = "Food"
+  url = "/food/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "movies"
+  name = "Movies"
+  url = "/movies/"
+  weight = 20
+
+[params.assets]
+  favicon = "favicon.ico"
+  favicon16x16 = "favicon-16x16.png"
+  favicon32x32 = "favicon-32x32.png"
+  apple_touch_icon = "apple-touch-icon.png"
