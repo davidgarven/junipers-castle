@@ -1,0 +1,26 @@
+/* Light Mode Colors */
+:root {
+    --theme: #f8f9fa;       /* Main page background */
+    --entry: #ffffff;       /* Post card background */
+    --primary: #1a1a1a;     /* Headings & main text */
+    --secondary: #555555;   /* Subtitles, dates, & summaries */
+    --tertiary: #e9ecef;    /* Code blocks & borders */
+    --content: #222222;     /* Article body text */
+    --border: #dee2e6;      /* Dividers & card outlines */
+}
+
+/* Dark Mode Colors */
+.dark {
+    --theme: #121417;       /* Main page background */
+    --entry: #1b1f24;       /* Post card background */
+    --primary: #e6edf3;     /* Headings & main text */
+    --secondary: #8b949e;   /* Subtitles, dates, & summaries */
+    --tertiary: #262c34;    /* Code blocks & borders */
+    --content: #d0d7de;     /* Article body text */
+    --border: #30363d;      /* Dividers & card outlines */
+}
+
+/* Optional: Custom accent color for links */
+.post-content a {
+    color: #58a6ff;
+}
